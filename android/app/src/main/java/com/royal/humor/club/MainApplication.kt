@@ -1,4 +1,4 @@
-package com.royalhumorclub
+package com.royal.humor.club
 
 import android.app.Application
 import com.facebook.react.PackageList

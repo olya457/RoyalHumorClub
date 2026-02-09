@@ -1,4 +1,4 @@
-package com.royalhumorclub
+package com.royal.humor.club
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
