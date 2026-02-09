@@ -37,7 +37,7 @@ type Page = {
 
 const PAGES: Page[] = [
   {
-    title: 'Welcome to Royal Humor Club',
+    title: 'Welcome to RoyalJokees-Humor Club',
     body:
       "Ah-ha! You’ve entered my royal\ndomain of jokes.\nHere, laughter is serious business\n—and smiles are mandatory.",
     button: 'Enter the Club',
